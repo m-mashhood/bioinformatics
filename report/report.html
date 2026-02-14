@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BRCA1 Bioinformatics Pipeline Report</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f4f7f9;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 30px;
+            border-radius: 8px 8px 0 0;
+            text-align: center;
+        }
+        .container {
+            background-color: white;
+            padding: 40px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border-radius: 0 0 8px 8px;
+        }
+        h1 { margin: 0; font-size: 2.2em; }
+        h2 { border-bottom: 2px solid #3498db; padding-bottom: 10px; color: #2c3e50; margin-top: 40px; }
+        h3 { color: #2980b9; margin-top: 25px; }
+        
+        .metadata-box {
+            background-color: #ecf0f1;
+            padding: 20px;
+            border-left: 5px solid #3498db;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+
+        .ai-box {
+            background-color: #fffde7;
+            padding: 20px;
+            border-left: 5px solid #f1c40f;
+            margin: 20px 0;
+            border-radius: 4px;
+            font-size: 0.95em;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 0.9em;
+        }
+        th {
+            background-color: #34495e;
+            color: white;
+            text-align: left;
+            padding: 12px;
+        }
+        td {
+            padding: 12px;
+            border-bottom: 1px solid #ddd;
+        }
+        tr:nth-child(even) { background-color: #f9f9f9; }
+        tr:hover { background-color: #f1f1f1; }
+
+        .tag {
+            display: inline-block;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 0.8em;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        .tag-pathogenic { background-color: #e74c3c; color: white; }
+        .tag-benign { background-color: #27ae60; color: white; }
+        .tag-conflict { background-color: #f39c12; color: white; }
+
+        .analysis-note {
+            font-style: italic;
+            background-color: #e3f2fd;
+            padding: 15px;
+            border-radius: 4px;
+            margin: 15px 0;
+            border: 1px solid #bbdefb;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 0.8em;
+            color: #7f8c8d;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>BRCA1 Bioinformatics Analysis Report</h1>
+    <p>Integrated Data Pipeline: UniProt | ClinVar | gnomAD | ChEMBL</p>
+	<p>Author: Muhammad Mashhood (s207125)</p>
+</header>
+
+<div class="container">
+
+    <section id="introduction">
+        <h2>Section 1: Introduction</h2>
+        <p>This project investigates the biological and pharmacological profile of the <strong>BRCA1</strong> protein (Breast cancer type 1 susceptibility protein). BRCA1 is a critical tumor suppressor involved in the repair of double-strand DNA breaks via homologous recombination. The goal of this analysis is to create a synchronized data pipeline that maps clinical variants from <strong>ClinVar</strong>, population frequencies from <strong>gnomAD</strong>, and small-molecule interactions from <strong>ChEMBL</strong>.</p>
+        <p>By integrating these diverse sources, we aim to identify high-confidence pathogenic mutations while acknowledging the technical biases and data gaps inherent in current genomic databases.</p>
+        <div class="metadata-box">
+            <strong>Primary IDs:</strong> UniProt: P38398 | NCBI Gene: 672 | Target: CHEMBL5990
+        </div>
+    </section>
+
+    <section id="methods">
+        <h2>Section 2: Methods (Pipeline)</h2>
+        <p>The pipeline was built using a modular Python architecture designed for reproducibility. Key features include:</p>
+        <ul>
+            <li><strong>APIs:</strong> UniProt REST (Metadata), NCBI Entrez (ESearch/ESummary/EFetch), gnomAD GraphQL (v3.1), and ChEMBL REST (Activity).</li>
+            <li><strong>Caching System:</strong> To ensure stability and respect API rate limits, a local caching layer stores responses in <code>/cache</code>. This allows for offline re-runs of the analysis.</li>
+            <li><strong>Sanity Checks:</strong> Programmatic validation resolves protein isoform mismatches. A "Smart-Mapping" algorithm was used to verify the 1863 aa canonical sequence against various RefSeq versions.</li>
+        </ul>
+    </section>
+
+    <section id="stage1">
+        <h2>Section 3: Results & Analysis</h2>
+        
+        <h3>Stage 1: Protein Profile & Validation</h3>
+        <p><strong>Sanity Check Finding:</strong> Initially, the UniProt sequence (1863 aa) did not match the primary NCBI RefSeq retrieved (1884 aa). Out of 33 associated RefSeq IDs, a 1:1 match was identified through automated scanning.</p>
+        
+        <div class="analysis-note">
+            <strong>Resolution:</strong> The pipeline successfully verified the sequence against <strong>RefSeq NP_001394522.1 (1863 aa)</strong>. Discrepancies were attributed to alternative splicing and database synchronization lags.
+        </div>
+
+        
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Feature</th>
+                    <th>Details</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td><strong>Official Name</strong></td><td>Breast cancer type 1 susceptibility protein</td></tr>
+                <tr><td><strong>Function</strong></td><td>E3 ubiquitin-protein ligase; DNA double-strand break repair; Maintains genomic stability.</td></tr>
+                <tr><td><strong>Key Domains</strong></td><td>Zinc Finger (RING) [N-term]; BRCT Domains [C-term].</td></tr>
+                <tr><td><strong>Sequence Length</strong></td><td>1863 aa (Validated)</td></tr>
+            </tbody>
+        </table>
+
+        <h3>Stage 2: ClinVar Variants & Evidence Integrity</h3>
+        <p>A diverse set of variants was extracted to evaluate the relationship between submission volume and clinical consensus.</p>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Variant ID</th>
+                    <th>Name (HGVS)</th>
+                    <th>Significance</th>
+                    <th>Review Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>662455</td>
+                    <td>c.5360G&gt;A (p.Cys1787Tyr)</td>
+                    <td><span class="tag tag-pathogenic">Likely pathogenic</span></td>
+                    <td>Criteria provided, multiple submitters</td>
+                </tr>
+                <tr>
+                    <td>184039</td>
+                    <td>c.3358G&gt;A (p.Val1120Ile)</td>
+                    <td><span class="tag tag-conflict">Conflicting</span></td>
+                    <td>Criteria provided, conflicting interpretations</td>
+                </tr>
+                <tr>
+                    <td>136541</td>
+                    <td>c.1392C&gt;T (p.Thr464=)</td>
+                    <td><span class="tag tag-benign">Benign</span></td>
+                    <td>Reviewed by expert panel (★★★)</td>
+                </tr>
+                <tr>
+                    <td>125880</td>
+                    <td>c.547+14del</td>
+                    <td><span class="tag tag-conflict">Conflicting</span></td>
+                    <td>Criteria provided, conflicting interpretations</td>
+                </tr>
+                <tr>
+                    <td>91592</td>
+                    <td>c.2525A&gt;G (p.Glu842Gly)</td>
+                    <td><span class="tag tag-benign">Benign</span></td>
+                    <td>Reviewed by expert panel (★★★)</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="analysis-note">
+            <strong>Conflict Analysis:</strong> My analysis shows that clinical data is often "messy." Variant c.3358G>A (ID: 184039) is caught in a 'Conflicting' state despite multiple submissions. From an engineering perspective, this confirms that 'volume' of reports does not guarantee 'truth.' Expert-reviewed variants like ID: 136541 provide a necessary gold standard for pipeline validation.
+        </div>
+
+        <h3>Stage 3: Population Frequency (gnomAD)</h3>
+        <p>Frequencies were retrieved using the gnomAD GraphQL API (Build GRCh38).</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Variant ID</th>
+                    <th>HGVSc</th>
+                    <th>Allele Frequency</th>
+                    <th>gnomAD Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>662455</td><td>c.5360G&gt;A</td><td>0.000000</td><td>Not found (AF=0)</td></tr>
+                <tr><td>184039</td><td>c.3358G&gt;A</td><td>0.000007</td><td>Found</td></tr>
+                <tr><td>136541</td><td>c.1392C&gt;T</td><td>0.000066</td><td>Found</td></tr>
+                <tr><td>125880</td><td>c.547+14del</td><td>0.000053</td><td>Found</td></tr>
+                <tr><td>91592</td><td>c.2525A&gt;G</td><td>0.000020</td><td>Found</td></tr>
+            </tbody>
+        </table>
+        
+        <p><strong>Bias & Limitations:</strong> The AF of 0.00 for our 'Likely Pathogenic' variant is a biological signal; the mutation is so disruptive it is absent in healthy populations. However, we identified ascertainment bias due to the database's reliance on specific ancestries, making these "rare" frequencies potentially less accurate for underrepresented groups.</p>
+
+        <h3>Stage 4: Pharmacology Data (ChEMBL)</h3>
+        <p>Target: <strong>CHEMBL5990</strong>. Selection logic focused on compounds disrupting BRCT-domain interactions.</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Compound ID</th>
+                    <th>Type</th>
+                    <th>Value</th>
+                    <th>Unit</th>
+                    <th>Assay Context</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>CHEMBL400710</td><td>Ki</td><td>38000.0</td><td>nM</td><td>Inhibition of BRCT-BACH1 interaction</td></tr>
+                <tr><td>CHEMBL250901</td><td>Ki</td><td>30000.0</td><td>nM</td><td>Inhibition of BRCT-BACH1 interaction</td></tr>
+                <tr><td>CHEMBL1437974</td><td>Potency</td><td>10000.0</td><td>nM</td><td>PUBCHEM_BIOASSAY: qHTS Screen</td></tr>
+                <tr><td>CHEMBL1555567</td><td>Potency</td><td>39810.7</td><td>nM</td><td>PUBCHEM_BIOASSAY: qHTS Screen</td></tr>
+            </tbody>
+        </table>
+
+        
+
+        <div class="analysis-note">
+            <strong>Pharmacology Limitations:</strong> Binding affinity is significantly low (10µM - 40µM range). In standard drug development, a viable lead requires &lt;100nM. This highlights BRCA1 as a difficult target for small-molecule inhibition compared to enzymatic proteins.
+        </div>
+    </section>
+
+    <section id="discussion">
+        <h2>Section 4: Discussion</h2>
+        <p>The cross-source analysis reveals high consistency regarding the canonical sequence and established pathogenic variants. However, significant uncertainty remains in "conflicting" ClinVar records and high-micromolar drug binding values. The pipeline proves that while automation streamlines retrieval, human interpretation is required to navigate evidence gaps between expert-reviewed consensus and raw submissions. The "0" allele frequency in gnomAD provides strong circumstantial support for pathogenicity but must be viewed through the lens of population representation bias.</p>
+    </section>
+
+    <section id="ai-disclosure">
+        <h2>Section 5: AI Usage & Collaboration</h2>
+        <div class="ai-box">
+            <p><strong>Tools Used:</strong> Gemini (Google AI)</p>
+            <p><strong>Collaboration Details:</strong> AI was used as a technical partner for pipeline architecture (specifically caching and GraphQL queries), data formatting, and assistance in summarizing complex biological conflicts. <strong>All data points</strong> (Sequence lengths, Variant IDs, Frequencies, and binding values) were manually verified by the author against the raw <code>/cache</code> JSON files to ensure absolute integrity.</p>
+        </div>
+    </section>
+
+    <section id="reproducibility">
+        <h2>Section 6: Reproducibility Card</h2>
+        <div class="metadata-box">
+            <ul>
+                <li><strong>Analysis Build:</strong> February 2026 / GRCh38</li>
+                <li><strong>Pipeline:</strong> Python 3.10+ / Requests / Pandas</li>
+                <li><strong>UniProt Release:</strong> 2025_05</li>
+                <li><strong>gnomAD Dataset:</strong> v3.1 (GraphQL)</li>
+                <li><strong>ChEMBL Version:</strong> v33</li>
+            </ul>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    <p>Final Submission | Bioinformatics Data Engineering Project | <a href="https://github.com/m-mashhood/bioinformatics">Github Repo</a></p>
+</footer>
+
+</body>
+</html>

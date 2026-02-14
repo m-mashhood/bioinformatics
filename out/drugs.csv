@@ -1,0 +1,21 @@
+Compound_ID,Type,Value,Unit,Assay_Description
+CHEMBL400710,Ki,38000.0,nM,Inhibition of BRCA1 assessed as BRCT-BACH1 interaction
+CHEMBL250901,Ki,30000.0,nM,Inhibition of BRCA1 assessed as BRCT-BACH1 interaction
+CHEMBL400100,Ki,39000.0,nM,Inhibition of BRCA1 assessed as BRCT-BACH1 interaction
+CHEMBL1437974,Potency,10000.0,nM,PUBCHEM_BIOASSAY: qHTS Assay for Inhibitors of BRCT-Phosphoprotein Interaction (Green Fluorophore). (Class of assay: confirmatory) 
+CHEMBL1555567,Potency,39810.7,nM,PUBCHEM_BIOASSAY: qHTS Assay for Inhibitors of BRCT-Phosphoprotein Interaction (Green Fluorophore). (Class of assay: confirmatory) 
+CHEMBL1437867,Potency,31622.8,nM,PUBCHEM_BIOASSAY: qHTS Assay for Inhibitors of BRCT-Phosphoprotein Interaction (Green Fluorophore). (Class of assay: confirmatory) 
+CHEMBL1299346,Potency,25118.9,nM,PUBCHEM_BIOASSAY: qHTS Assay for Inhibitors of BRCT-Phosphoprotein Interaction (Green Fluorophore). (Class of assay: confirmatory) 
+CHEMBL1369266,Potency,12589.3,nM,PUBCHEM_BIOASSAY: qHTS Assay for Inhibitors of BRCT-Phosphoprotein Interaction (Green Fluorophore). (Class of assay: confirmatory) 
+CHEMBL338790,Potency,12589.3,nM,PUBCHEM_BIOASSAY: qHTS Assay for Inhibitors of BRCT-Phosphoprotein Interaction (Green Fluorophore). (Class of assay: confirmatory) 
+CHEMBL3196267,Potency,31622.8,nM,PUBCHEM_BIOASSAY: qHTS Assay for Inhibitors of BRCT-Phosphoprotein Interaction (Green Fluorophore). (Class of assay: confirmatory) 
+CHEMBL1368261,Potency,39810.7,nM,PUBCHEM_BIOASSAY: qHTS Assay for Inhibitors of BRCT-Phosphoprotein Interaction (Green Fluorophore). (Class of assay: confirmatory) 
+CHEMBL1329414,Potency,25118.9,nM,PUBCHEM_BIOASSAY: qHTS Assay for Inhibitors of BRCT-Phosphoprotein Interaction (Green Fluorophore). (Class of assay: confirmatory) 
+CHEMBL72365,Potency,15848.9,nM,PUBCHEM_BIOASSAY: qHTS Assay for Inhibitors of BRCT-Phosphoprotein Interaction (Green Fluorophore). (Class of assay: confirmatory) 
+CHEMBL1516772,Potency,31622.8,nM,PUBCHEM_BIOASSAY: qHTS Assay for Inhibitors of BRCT-Phosphoprotein Interaction (Green Fluorophore). (Class of assay: confirmatory) 
+CHEMBL1379677,Potency,794.3,nM,PUBCHEM_BIOASSAY: qHTS Assay for Inhibitors of BRCT-Phosphoprotein Interaction (Green Fluorophore). (Class of assay: confirmatory) 
+CHEMBL1527008,Potency,3162.3,nM,PUBCHEM_BIOASSAY: qHTS Assay for Inhibitors of BRCT-Phosphoprotein Interaction (Green Fluorophore). (Class of assay: confirmatory) 
+CHEMBL1556008,Potency,3981.1,nM,PUBCHEM_BIOASSAY: qHTS Assay for Inhibitors of BRCT-Phosphoprotein Interaction (Green Fluorophore). (Class of assay: confirmatory) 
+CHEMBL1448375,Potency,31622.8,nM,PUBCHEM_BIOASSAY: qHTS Assay for Inhibitors of BRCT-Phosphoprotein Interaction (Green Fluorophore). (Class of assay: confirmatory) 
+CHEMBL1448444,Potency,39810.7,nM,PUBCHEM_BIOASSAY: qHTS Assay for Inhibitors of BRCT-Phosphoprotein Interaction (Green Fluorophore). (Class of assay: confirmatory) 
+CHEMBL129177,Potency,31622.8,nM,PUBCHEM_BIOASSAY: qHTS Assay for Inhibitors of BRCT-Phosphoprotein Interaction (Green Fluorophore). (Class of assay: confirmatory) 

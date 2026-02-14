@@ -1,0 +1,1241 @@
+{
+  "header": {
+    "type": "esummary",
+    "version": "0.3"
+  },
+  "result": {
+    "uids": [
+      "4690250",
+      "4690225",
+      "4689574",
+      "4689389",
+      "4689213",
+      "4688517",
+      "4687778",
+      "4686574",
+      "4686566",
+      "4685876"
+    ],
+    "4690250": {
+      "uid": "4690250",
+      "obj_type": "Deletion",
+      "accession": "VCV004690250",
+      "accession_version": "VCV004690250.1",
+      "title": "NM_007294.4(BRCA1):c.4495del (p.Ser1499fs)",
+      "variation_set": [
+        {
+          "measure_id": "4801706",
+          "variation_xrefs": [],
+          "variation_name": "NM_007294.4(BRCA1):c.4495del (p.Ser1499fs)",
+          "cdna_change": "c.4495del",
+          "aliases": [],
+          "variation_loc": [
+            {
+              "status": "current",
+              "assembly_name": "GRCh38",
+              "chr": "17",
+              "band": "",
+              "start": "43074511",
+              "stop": "43074511",
+              "inner_start": "",
+              "inner_stop": "",
+              "outer_start": "",
+              "outer_stop": "",
+              "display_start": "43074511",
+              "display_stop": "43074511",
+              "assembly_acc_ver": "GCF_000001405.38",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            },
+            {
+              "status": "previous",
+              "assembly_name": "GRCh37",
+              "chr": "17",
+              "band": "",
+              "start": "41226528",
+              "stop": "41226528",
+              "inner_start": "",
+              "inner_stop": "",
+              "outer_start": "",
+              "outer_stop": "",
+              "display_start": "41226528",
+              "display_stop": "41226528",
+              "assembly_acc_ver": "GCF_000001405.25",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            }
+          ],
+          "allele_freq_set": [],
+          "variant_type": "Deletion",
+          "canonical_spdi": "NC_000017.11:43074510:AA:A",
+          "common_name": ""
+        }
+      ],
+      "supporting_submissions": {
+        "scv": [
+          "SCV007346489"
+        ],
+        "rcv": [
+          "RCV006458153"
+        ]
+      },
+      "germline_classification": {
+        "description": "Likely pathogenic",
+        "last_evaluated": "2025/06/02 00:00",
+        "review_status": "criteria provided, single submitter",
+        "fda_recognized_database": "",
+        "trait_set": [
+          {
+            "trait_xrefs": [
+              {
+                "db_source": "Orphanet",
+                "db_id": "145"
+              },
+              {
+                "db_source": "MedGen",
+                "db_id": "C2676676"
+              },
+              {
+                "db_source": "MONDO",
+                "db_id": "MONDO:0011450"
+              },
+              {
+                "db_source": "OMIM",
+                "db_id": "604370"
+              }
+            ],
+            "trait_name": "Breast-ovarian cancer, familial, susceptibility to, 1"
+          }
+        ]
+      },
+      "clinical_impact_classification": {
+        "description": "",
+        "last_evaluated": "1/01/01 00:00",
+        "review_status": "",
+        "fda_recognized_database": "",
+        "trait_set": []
+      },
+      "oncogenicity_classification": {
+        "description": "",
+        "last_evaluated": "1/01/01 00:00",
+        "review_status": "",
+        "fda_recognized_database": "",
+        "trait_set": []
+      },
+      "record_status": "",
+      "gene_sort": "BRCA1",
+      "chr_sort": "17",
+      "location_sort": "00000000000043074511",
+      "variation_set_name": "",
+      "variation_set_id": "",
+      "genes": [
+        {
+          "symbol": "BRCA1",
+          "geneid": "672",
+          "strand": "-",
+          "source": "submitted"
+        }
+      ],
+      "molecular_consequence_list": [
+        "frameshift variant",
+        "intron variant"
+      ],
+      "protein_change": "S1202fs, S1203fs, S1330fs, S1370fs, S1371fs, S1372fs, S1386fs, S1387fs, S1388fs, S1409fs, S1410fs, S1411fs, S1427fs, S1428fs, S1429fs, S1430fs, S1432fs, S1450fs, S1451fs, S1452fs, S1455fs, S1456fs, S1457fs, S1458fs, S1471fs, S1472fs, S1473fs, S1479fs, S1480fs, S1494fs, S1495fs, S1496fs, S1497fs, S1498fs, S1499fs, S1519fs, S1520fs, S1521fs, S228fs, S268fs, S269fs, S282fs, S283fs, S286fs, S287fs, S306fs, S307fs, S308fs, S314fs, S316fs, S324fs, S325fs, S326fs, S328fs, S329fs, S347fs, S348fs, S349fs, S351fs, S353fs, S354fs, S355fs, S356fs, S357fs, S369fs, S370fs, S371fs, S392fs, S393fs, S394fs, S395fs, S396fs, S417fs, S418fs, S630fs, S631fs",
+      "fda_recognized_database": ""
+    },
+    "4690225": {
+      "uid": "4690225",
+      "obj_type": "Duplication",
+      "accession": "VCV004690225",
+      "accession_version": "VCV004690225.1",
+      "title": "NM_007294.4(BRCA1):c.4112_4113dup (p.Cys1372fs)",
+      "variation_set": [
+        {
+          "measure_id": "4801681",
+          "variation_xrefs": [],
+          "variation_name": "NM_007294.4(BRCA1):c.4112_4113dup (p.Cys1372fs)",
+          "cdna_change": "c.4112_4113dup",
+          "aliases": [],
+          "variation_loc": [
+            {
+              "status": "current",
+              "assembly_name": "GRCh38",
+              "chr": "17",
+              "band": "",
+              "start": "43091015",
+              "stop": "43091016",
+              "inner_start": "",
+              "inner_stop": "",
+              "outer_start": "",
+              "outer_stop": "",
+              "display_start": "43091015",
+              "display_stop": "43091016",
+              "assembly_acc_ver": "GCF_000001405.38",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            },
+            {
+              "status": "previous",
+              "assembly_name": "GRCh37",
+              "chr": "17",
+              "band": "",
+              "start": "41243032",
+              "stop": "41243033",
+              "inner_start": "",
+              "inner_stop": "",
+              "outer_start": "",
+              "outer_stop": "",
+              "display_start": "41243032",
+              "display_stop": "41243033",
+              "assembly_acc_ver": "GCF_000001405.25",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            }
+          ],
+          "allele_freq_set": [],
+          "variant_type": "Duplication",
+          "canonical_spdi": "NC_000017.11:43091015:CCC:CCCCC",
+          "common_name": ""
+        }
+      ],
+      "supporting_submissions": {
+        "scv": [
+          "SCV007346421"
+        ],
+        "rcv": [
+          "RCV006458132"
+        ]
+      },
+      "germline_classification": {
+        "description": "Likely pathogenic",
+        "last_evaluated": "2025/04/23 00:00",
+        "review_status": "criteria provided, single submitter",
+        "fda_recognized_database": "",
+        "trait_set": [
+          {
+            "trait_xrefs": [
+              {
+                "db_source": "Orphanet",
+                "db_id": "145"
+              },
+              {
+                "db_source": "MedGen",
+                "db_id": "C2676676"
+              },
+              {
+                "db_source": "MONDO",
+                "db_id": "MONDO:0011450"
+              },
+              {
+                "db_source": "OMIM",
+                "db_id": "604370"
+              }
+            ],
+            "trait_name": "Breast-ovarian cancer, familial, susceptibility to, 1"
+          }
+        ]
+      },
+      "clinical_impact_classification": {
+        "description": "",
+        "last_evaluated": "1/01/01 00:00",
+        "review_status": "",
+        "fda_recognized_database": "",
+        "trait_set": []
+      },
+      "oncogenicity_classification": {
+        "description": "",
+        "last_evaluated": "1/01/01 00:00",
+        "review_status": "",
+        "fda_recognized_database": "",
+        "trait_set": []
+      },
+      "record_status": "",
+      "gene_sort": "BRCA1",
+      "chr_sort": "17",
+      "location_sort": "00000000000043091015",
+      "variation_set_name": "",
+      "variation_set_id": "",
+      "genes": [
+        {
+          "symbol": "BRCA1",
+          "geneid": "672",
+          "strand": "-",
+          "source": "submitted"
+        }
+      ],
+      "molecular_consequence_list": [
+        "frameshift variant"
+      ],
+      "protein_change": "C101fs, C1076fs, C1204fs, C1244fs, C1245fs, C1260fs, C1261fs, C1283fs, C1284fs, C1301fs, C1302fs, C1304fs, C1305fs, C1324fs, C1325fs, C1330fs, C1331fs, C1345fs, C1346fs, C1369fs, C1371fs, C1372fs, C141fs, C142fs, C157fs, C158fs, C160fs, C180fs, C181fs, C188fs, C189fs, C198fs, C199fs, C201fs, C202fs, C221fs, C222fs, C224fs, C227fs, C228fs, C229fs, C230fs, C242fs, C243fs, C266fs, C267fs, C268fs, C269fs, C504fs",
+      "fda_recognized_database": ""
+    },
+    "4689574": {
+      "uid": "4689574",
+      "obj_type": "Duplication",
+      "accession": "VCV004689574",
+      "accession_version": "VCV004689574.1",
+      "title": "NC_000017.10:g.(41251898_41256138)_(41258551_41267742)dup",
+      "variation_set": [
+        {
+          "measure_id": "4801031",
+          "variation_xrefs": [],
+          "variation_name": "NC_000017.10:g.(41251898_41256138)_(41258551_41267742)dup",
+          "cdna_change": "NC_000017.10:g.(41251898_41256138)_(41258551_41267742)dup",
+          "aliases": [],
+          "variation_loc": [
+            {
+              "status": "previous",
+              "assembly_name": "GRCh37",
+              "chr": "17",
+              "band": "",
+              "start": "41251898",
+              "stop": "41267742",
+              "inner_start": "41256138",
+              "inner_stop": "41258551",
+              "outer_start": "41251898",
+              "outer_stop": "41267742",
+              "display_start": "41251898",
+              "display_stop": "41267742",
+              "assembly_acc_ver": "GCF_000001405.25",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            }
+          ],
+          "allele_freq_set": [],
+          "variant_type": "Duplication",
+          "canonical_spdi": "",
+          "common_name": ""
+        }
+      ],
+      "supporting_submissions": {
+        "scv": [
+          "SCV007341997"
+        ],
+        "rcv": [
+          "RCV006461071"
+        ]
+      },
+      "germline_classification": {
+        "description": "Pathogenic",
+        "last_evaluated": "2026/01/07 00:00",
+        "review_status": "criteria provided, single submitter",
+        "fda_recognized_database": "",
+        "trait_set": [
+          {
+            "trait_xrefs": [
+              {
+                "db_source": "Orphanet",
+                "db_id": "145"
+              },
+              {
+                "db_source": "MedGen",
+                "db_id": "C0677776"
+              },
+              {
+                "db_source": "MeSH",
+                "db_id": "D061325"
+              },
+              {
+                "db_source": "MONDO",
+                "db_id": "MONDO:0003582"
+              }
+            ],
+            "trait_name": "Hereditary breast ovarian cancer syndrome"
+          }
+        ]
+      },
+      "clinical_impact_classification": {
+        "description": "",
+        "last_evaluated": "1/01/01 00:00",
+        "review_status": "",
+        "fda_recognized_database": "",
+        "trait_set": []
+      },
+      "oncogenicity_classification": {
+        "description": "",
+        "last_evaluated": "1/01/01 00:00",
+        "review_status": "",
+        "fda_recognized_database": "",
+        "trait_set": []
+      },
+      "record_status": "",
+      "gene_sort": "BRCA1",
+      "chr_sort": "17",
+      "location_sort": "99999999999999999999",
+      "variation_set_name": "",
+      "variation_set_id": "",
+      "genes": [
+        {
+          "symbol": "BRCA1",
+          "geneid": "672",
+          "strand": "-",
+          "source": "submitted"
+        }
+      ],
+      "molecular_consequence_list": [],
+      "protein_change": "",
+      "fda_recognized_database": ""
+    },
+    "4689389": {
+      "uid": "4689389",
+      "obj_type": "single nucleotide variant",
+      "accession": "VCV004689389",
+      "accession_version": "VCV004689389.1",
+      "title": "NM_007294.4(BRCA1):c.3665A>G (p.Glu1222Gly)",
+      "variation_set": [
+        {
+          "measure_id": "4800847",
+          "variation_xrefs": [],
+          "variation_name": "NM_007294.4(BRCA1):c.3665A>G (p.Glu1222Gly)",
+          "cdna_change": "c.3665A>G",
+          "aliases": [],
+          "variation_loc": [
+            {
+              "status": "current",
+              "assembly_name": "GRCh38",
+              "chr": "17",
+              "band": "",
+              "start": "43091866",
+              "stop": "43091866",
+              "inner_start": "",
+              "inner_stop": "",
+              "outer_start": "",
+              "outer_stop": "",
+              "display_start": "43091866",
+              "display_stop": "43091866",
+              "assembly_acc_ver": "GCF_000001405.38",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            },
+            {
+              "status": "previous",
+              "assembly_name": "GRCh37",
+              "chr": "17",
+              "band": "",
+              "start": "41243883",
+              "stop": "41243883",
+              "inner_start": "",
+              "inner_stop": "",
+              "outer_start": "",
+              "outer_stop": "",
+              "display_start": "41243883",
+              "display_stop": "41243883",
+              "assembly_acc_ver": "GCF_000001405.25",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            }
+          ],
+          "allele_freq_set": [],
+          "variant_type": "single nucleotide variant",
+          "canonical_spdi": "NC_000017.11:43091865:T:C",
+          "common_name": ""
+        }
+      ],
+      "supporting_submissions": {
+        "scv": [
+          "SCV007344061"
+        ],
+        "rcv": [
+          "RCV006460886"
+        ]
+      },
+      "germline_classification": {
+        "description": "Uncertain significance",
+        "last_evaluated": "2026/01/14 00:00",
+        "review_status": "criteria provided, single submitter",
+        "fda_recognized_database": "",
+        "trait_set": [
+          {
+            "trait_xrefs": [
+              {
+                "db_source": "MedGen",
+                "db_id": "CN169374"
+              }
+            ],
+            "trait_name": "not specified"
+          }
+        ]
+      },
+      "clinical_impact_classification": {
+        "description": "",
+        "last_evaluated": "1/01/01 00:00",
+        "review_status": "",
+        "fda_recognized_database": "",
+        "trait_set": []
+      },
+      "oncogenicity_classification": {
+        "description": "",
+        "last_evaluated": "1/01/01 00:00",
+        "review_status": "",
+        "fda_recognized_database": "",
+        "trait_set": []
+      },
+      "record_status": "",
+      "gene_sort": "LOC126862571",
+      "chr_sort": "17",
+      "location_sort": "00000000000043091866",
+      "variation_set_name": "",
+      "variation_set_id": "",
+      "genes": [
+        {
+          "symbol": "LOC126862571",
+          "geneid": "126862571",
+          "strand": "+",
+          "source": "submitted"
+        },
+        {
+          "symbol": "BRCA1",
+          "geneid": "672",
+          "strand": "-",
+          "source": "submitted"
+        }
+      ],
+      "molecular_consequence_list": [
+        "missense variant",
+        "intron variant"
+      ],
+      "protein_change": "E1054G, E1094G, E1095G, E1110G, E1111G, E1133G, E1134G, E1151G, E1152G, E1154G, E1155G, E1174G, E1175G, E1180G, E1181G, E1195G, E1196G, E1219G, E1221G, E1222G, E354G, E926G",
+      "fda_recognized_database": ""
+    },
+    "4689213": {
+      "uid": "4689213",
+      "obj_type": "single nucleotide variant",
+      "accession": "VCV004689213",
+      "accession_version": "VCV004689213.1",
+      "title": "NM_007294.4(BRCA1):c.3635C>A (p.Ser1212Ter)",
+      "variation_set": [
+        {
+          "measure_id": "1245741",
+          "variation_xrefs": [],
+          "variation_name": "NM_007294.4(BRCA1):c.3635C>A (p.Ser1212Ter)",
+          "cdna_change": "c.3635C>A",
+          "aliases": [],
+          "variation_loc": [
+            {
+              "status": "current",
+              "assembly_name": "GRCh38",
+              "chr": "17",
+              "band": "17q21.31",
+              "start": "43091896",
+              "stop": "43091896",
+              "inner_start": "",
+              "inner_stop": "",
+              "outer_start": "",
+              "outer_stop": "",
+              "display_start": "43091896",
+              "display_stop": "43091896",
+              "assembly_acc_ver": "GCF_000001405.38",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            },
+            {
+              "status": "previous",
+              "assembly_name": "GRCh37",
+              "chr": "17",
+              "band": "17q21.31",
+              "start": "41243913",
+              "stop": "41243913",
+              "inner_start": "",
+              "inner_stop": "",
+              "outer_start": "",
+              "outer_stop": "",
+              "display_start": "41243913",
+              "display_stop": "41243913",
+              "assembly_acc_ver": "GCF_000001405.25",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            }
+          ],
+          "allele_freq_set": [],
+          "variant_type": "single nucleotide variant",
+          "canonical_spdi": "NC_000017.11:43091895:G:T",
+          "common_name": ""
+        }
+      ],
+      "supporting_submissions": {
+        "scv": [
+          "SCV007341711"
+        ],
+        "rcv": [
+          "RCV006460710"
+        ]
+      },
+      "germline_classification": {
+        "description": "Pathogenic",
+        "last_evaluated": "2026/01/20 00:00",
+        "review_status": "criteria provided, single submitter",
+        "fda_recognized_database": "",
+        "trait_set": [
+          {
+            "trait_xrefs": [
+              {
+                "db_source": "Orphanet",
+                "db_id": "145"
+              },
+              {
+                "db_source": "MedGen",
+                "db_id": "C0677776"
+              },
+              {
+                "db_source": "MeSH",
+                "db_id": "D061325"
+              },
+              {
+                "db_source": "MONDO",
+                "db_id": "MONDO:0003582"
+              }
+            ],
+            "trait_name": "Hereditary breast ovarian cancer syndrome"
+          }
+        ]
+      },
+      "clinical_impact_classification": {
+        "description": "",
+        "last_evaluated": "1/01/01 00:00",
+        "review_status": "",
+        "fda_recognized_database": "",
+        "trait_set": []
+      },
+      "oncogenicity_classification": {
+        "description": "",
+        "last_evaluated": "1/01/01 00:00",
+        "review_status": "",
+        "fda_recognized_database": "",
+        "trait_set": []
+      },
+      "record_status": "",
+      "gene_sort": "BRCA1",
+      "chr_sort": "17",
+      "location_sort": "00000000000043091896",
+      "variation_set_name": "",
+      "variation_set_id": "",
+      "genes": [
+        {
+          "symbol": "BRCA1",
+          "geneid": "672",
+          "strand": "-",
+          "source": "submitted"
+        },
+        {
+          "symbol": "LOC126862571",
+          "geneid": "126862571",
+          "strand": "+",
+          "source": "submitted"
+        }
+      ],
+      "molecular_consequence_list": [
+        "nonsense",
+        "intron variant"
+      ],
+      "protein_change": "S1165*, S1212*, S1084*, S1085*, S1145*, S1170*, S1171*, S1186*, S1211*, S1044*, S1144*, S344*, S1124*, S1142*, S1209*, S1100*, S1101*, S1123*, S1141*, S1164*, S1185*, S916*",
+      "fda_recognized_database": ""
+    },
+    "4688517": {
+      "uid": "4688517",
+      "obj_type": "Duplication",
+      "accession": "VCV004688517",
+      "accession_version": "VCV004688517.1",
+      "title": "NC_000017.10:g.(41249307_41251791)_(41251898_41256138)dup",
+      "variation_set": [
+        {
+          "measure_id": "4799977",
+          "variation_xrefs": [],
+          "variation_name": "NC_000017.10:g.(41249307_41251791)_(41251898_41256138)dup",
+          "cdna_change": "NC_000017.10:g.(41249307_41251791)_(41251898_41256138)dup",
+          "aliases": [],
+          "variation_loc": [
+            {
+              "status": "previous",
+              "assembly_name": "GRCh37",
+              "chr": "17",
+              "band": "",
+              "start": "41249307",
+              "stop": "41256138",
+              "inner_start": "41251791",
+              "inner_stop": "41251898",
+              "outer_start": "41249307",
+              "outer_stop": "41256138",
+              "display_start": "41249307",
+              "display_stop": "41256138",
+              "assembly_acc_ver": "GCF_000001405.25",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            }
+          ],
+          "allele_freq_set": [],
+          "variant_type": "Duplication",
+          "canonical_spdi": "",
+          "common_name": ""
+        }
+      ],
+      "supporting_submissions": {
+        "scv": [
+          "SCV007338973"
+        ],
+        "rcv": [
+          "RCV006457912"
+        ]
+      },
+      "germline_classification": {
+        "description": "Likely pathogenic",
+        "last_evaluated": "2025/12/05 00:00",
+        "review_status": "criteria provided, single submitter",
+        "fda_recognized_database": "",
+        "trait_set": [
+          {
+            "trait_xrefs": [
+              {
+                "db_source": "Orphanet",
+                "db_id": "145"
+              },
+              {
+                "db_source": "MedGen",
+                "db_id": "C0677776"
+              },
+              {
+                "db_source": "MeSH",
+                "db_id": "D061325"
+              },
+              {
+                "db_source": "MONDO",
+                "db_id": "MONDO:0003582"
+              }
+            ],
+            "trait_name": "Hereditary breast ovarian cancer syndrome"
+          }
+        ]
+      },
+      "clinical_impact_classification": {
+        "description": "",
+        "last_evaluated": "1/01/01 00:00",
+        "review_status": "",
+        "fda_recognized_database": "",
+        "trait_set": []
+      },
+      "oncogenicity_classification": {
+        "description": "",
+        "last_evaluated": "1/01/01 00:00",
+        "review_status": "",
+        "fda_recognized_database": "",
+        "trait_set": []
+      },
+      "record_status": "",
+      "gene_sort": "BRCA1",
+      "chr_sort": "17",
+      "location_sort": "99999999999999999999",
+      "variation_set_name": "",
+      "variation_set_id": "",
+      "genes": [
+        {
+          "symbol": "BRCA1",
+          "geneid": "672",
+          "strand": "-",
+          "source": "submitted"
+        }
+      ],
+      "molecular_consequence_list": [],
+      "protein_change": "",
+      "fda_recognized_database": ""
+    },
+    "4687778": {
+      "uid": "4687778",
+      "obj_type": "single nucleotide variant",
+      "accession": "VCV004687778",
+      "accession_version": "VCV004687778.1",
+      "title": "NM_007294.4(BRCA1):c.3199A>G (p.Asn1067Asp)",
+      "variation_set": [
+        {
+          "measure_id": "4799248",
+          "variation_xrefs": [],
+          "variation_name": "NM_007294.4(BRCA1):c.3199A>G (p.Asn1067Asp)",
+          "cdna_change": "c.3199A>G",
+          "aliases": [],
+          "variation_loc": [
+            {
+              "status": "current",
+              "assembly_name": "GRCh38",
+              "chr": "17",
+              "band": "17q21.31",
+              "start": "43092332",
+              "stop": "43092332",
+              "inner_start": "",
+              "inner_stop": "",
+              "outer_start": "",
+              "outer_stop": "",
+              "display_start": "43092332",
+              "display_stop": "43092332",
+              "assembly_acc_ver": "GCF_000001405.38",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            },
+            {
+              "status": "previous",
+              "assembly_name": "GRCh37",
+              "chr": "17",
+              "band": "17q21.31",
+              "start": "41244349",
+              "stop": "41244349",
+              "inner_start": "",
+              "inner_stop": "",
+              "outer_start": "",
+              "outer_stop": "",
+              "display_start": "41244349",
+              "display_stop": "41244349",
+              "assembly_acc_ver": "GCF_000001405.25",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            }
+          ],
+          "allele_freq_set": [],
+          "variant_type": "single nucleotide variant",
+          "canonical_spdi": "NC_000017.11:43092331:T:C",
+          "common_name": ""
+        }
+      ],
+      "supporting_submissions": {
+        "scv": [
+          "SCV007336138"
+        ],
+        "rcv": [
+          "RCV006454081"
+        ]
+      },
+      "germline_classification": {
+        "description": "Uncertain significance",
+        "last_evaluated": "2025/10/24 00:00",
+        "review_status": "criteria provided, single submitter",
+        "fda_recognized_database": "",
+        "trait_set": [
+          {
+            "trait_xrefs": [
+              {
+                "db_source": "MedGen",
+                "db_id": "CN169374"
+              }
+            ],
+            "trait_name": "not specified"
+          }
+        ]
+      },
+      "clinical_impact_classification": {
+        "description": "",
+        "last_evaluated": "1/01/01 00:00",
+        "review_status": "",
+        "fda_recognized_database": "",
+        "trait_set": []
+      },
+      "oncogenicity_classification": {
+        "description": "",
+        "last_evaluated": "1/01/01 00:00",
+        "review_status": "",
+        "fda_recognized_database": "",
+        "trait_set": []
+      },
+      "record_status": "",
+      "gene_sort": "BRCA1",
+      "chr_sort": "17",
+      "location_sort": "00000000000043092332",
+      "variation_set_name": "",
+      "variation_set_id": "",
+      "genes": [
+        {
+          "symbol": "BRCA1",
+          "geneid": "672",
+          "strand": "-",
+          "source": "submitted"
+        }
+      ],
+      "molecular_consequence_list": [
+        "missense variant",
+        "intron variant"
+      ],
+      "protein_change": "N1000D, N1019D, N1020D, N1025D, N1026D, N1040D, N1041D, N1064D, N1066D, N1067D, N771D, N899D, N939D, N940D, N955D, N956D, N978D, N979D, N996D, N997D, N999D",
+      "fda_recognized_database": ""
+    },
+    "4686574": {
+      "uid": "4686574",
+      "obj_type": "single nucleotide variant",
+      "accession": "VCV004686574",
+      "accession_version": "VCV004686574.1",
+      "title": "NM_007294.4(BRCA1):c.1103A>G (p.Glu368Gly)",
+      "variation_set": [
+        {
+          "measure_id": "4798037",
+          "variation_xrefs": [],
+          "variation_name": "NM_007294.4(BRCA1):c.1103A>G (p.Glu368Gly)",
+          "cdna_change": "c.1103A>G",
+          "aliases": [],
+          "variation_loc": [
+            {
+              "status": "current",
+              "assembly_name": "GRCh38",
+              "chr": "17",
+              "band": "17q21.31",
+              "start": "43094428",
+              "stop": "43094428",
+              "inner_start": "",
+              "inner_stop": "",
+              "outer_start": "",
+              "outer_stop": "",
+              "display_start": "43094428",
+              "display_stop": "43094428",
+              "assembly_acc_ver": "GCF_000001405.38",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            },
+            {
+              "status": "previous",
+              "assembly_name": "GRCh37",
+              "chr": "17",
+              "band": "17q21.31",
+              "start": "41246445",
+              "stop": "41246445",
+              "inner_start": "",
+              "inner_stop": "",
+              "outer_start": "",
+              "outer_stop": "",
+              "display_start": "41246445",
+              "display_stop": "41246445",
+              "assembly_acc_ver": "GCF_000001405.25",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            }
+          ],
+          "allele_freq_set": [],
+          "variant_type": "single nucleotide variant",
+          "canonical_spdi": "NC_000017.11:43094427:T:C",
+          "common_name": ""
+        }
+      ],
+      "supporting_submissions": {
+        "scv": [
+          "SCV007334681"
+        ],
+        "rcv": [
+          "RCV006450763"
+        ]
+      },
+      "germline_classification": {
+        "description": "Uncertain significance",
+        "last_evaluated": "2026/01/05 00:00",
+        "review_status": "criteria provided, single submitter",
+        "fda_recognized_database": "",
+        "trait_set": [
+          {
+            "trait_xrefs": [
+              {
+                "db_source": "Orphanet",
+                "db_id": "145"
+              },
+              {
+                "db_source": "MedGen",
+                "db_id": "C2676676"
+              },
+              {
+                "db_source": "MONDO",
+                "db_id": "MONDO:0011450"
+              },
+              {
+                "db_source": "OMIM",
+                "db_id": "604370"
+              }
+            ],
+            "trait_name": "Breast-ovarian cancer, familial, susceptibility to, 1"
+          }
+        ]
+      },
+      "clinical_impact_classification": {
+        "description": "",
+        "last_evaluated": "1/01/01 00:00",
+        "review_status": "",
+        "fda_recognized_database": "",
+        "trait_set": []
+      },
+      "oncogenicity_classification": {
+        "description": "",
+        "last_evaluated": "1/01/01 00:00",
+        "review_status": "",
+        "fda_recognized_database": "",
+        "trait_set": []
+      },
+      "record_status": "",
+      "gene_sort": "BRCA1",
+      "chr_sort": "17",
+      "location_sort": "00000000000043094428",
+      "variation_set_name": "",
+      "variation_set_id": "",
+      "genes": [
+        {
+          "symbol": "BRCA1",
+          "geneid": "672",
+          "strand": "-",
+          "source": "submitted"
+        }
+      ],
+      "molecular_consequence_list": [
+        "missense variant",
+        "intron variant"
+      ],
+      "protein_change": "E200G, E240G, E241G, E256G, E257G, E279G, E280G, E297G, E298G, E300G, E301G, E320G, E321G, E326G, E327G, E341G, E342G, E365G, E367G, E368G, E72G",
+      "fda_recognized_database": ""
+    },
+    "4686566": {
+      "uid": "4686566",
+      "obj_type": "single nucleotide variant",
+      "accession": "VCV004686566",
+      "accession_version": "VCV004686566.1",
+      "title": "NM_007294.4(BRCA1):c.4228G>A (p.Glu1410Lys)",
+      "variation_set": [
+        {
+          "measure_id": "4798029",
+          "variation_xrefs": [],
+          "variation_name": "NM_007294.4(BRCA1):c.4228G>A (p.Glu1410Lys)",
+          "cdna_change": "c.4228G>A",
+          "aliases": [],
+          "variation_loc": [
+            {
+              "status": "current",
+              "assembly_name": "GRCh38",
+              "chr": "17",
+              "band": "17q21.31",
+              "start": "43082533",
+              "stop": "43082533",
+              "inner_start": "",
+              "inner_stop": "",
+              "outer_start": "",
+              "outer_stop": "",
+              "display_start": "43082533",
+              "display_stop": "43082533",
+              "assembly_acc_ver": "GCF_000001405.38",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            },
+            {
+              "status": "previous",
+              "assembly_name": "GRCh37",
+              "chr": "17",
+              "band": "17q21.31",
+              "start": "41234550",
+              "stop": "41234550",
+              "inner_start": "",
+              "inner_stop": "",
+              "outer_start": "",
+              "outer_stop": "",
+              "display_start": "41234550",
+              "display_stop": "41234550",
+              "assembly_acc_ver": "GCF_000001405.25",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            }
+          ],
+          "allele_freq_set": [],
+          "variant_type": "single nucleotide variant",
+          "canonical_spdi": "NC_000017.11:43082532:C:T",
+          "common_name": ""
+        }
+      ],
+      "supporting_submissions": {
+        "scv": [
+          "SCV007127617"
+        ],
+        "rcv": [
+          "RCV006450755"
+        ]
+      },
+      "germline_classification": {
+        "description": "Uncertain significance",
+        "last_evaluated": "2025/12/01 00:00",
+        "review_status": "criteria provided, single submitter",
+        "fda_recognized_database": "",
+        "trait_set": [
+          {
+            "trait_xrefs": [
+              {
+                "db_source": "Orphanet",
+                "db_id": "145"
+              },
+              {
+                "db_source": "MedGen",
+                "db_id": "C2676676"
+              },
+              {
+                "db_source": "MONDO",
+                "db_id": "MONDO:0011450"
+              },
+              {
+                "db_source": "OMIM",
+                "db_id": "604370"
+              }
+            ],
+            "trait_name": "Breast-ovarian cancer, familial, susceptibility to, 1"
+          }
+        ]
+      },
+      "clinical_impact_classification": {
+        "description": "",
+        "last_evaluated": "1/01/01 00:00",
+        "review_status": "",
+        "fda_recognized_database": "",
+        "trait_set": []
+      },
+      "oncogenicity_classification": {
+        "description": "",
+        "last_evaluated": "1/01/01 00:00",
+        "review_status": "",
+        "fda_recognized_database": "",
+        "trait_set": []
+      },
+      "record_status": "",
+      "gene_sort": "BRCA1",
+      "chr_sort": "17",
+      "location_sort": "00000000000043082533",
+      "variation_set_name": "",
+      "variation_set_id": "",
+      "genes": [
+        {
+          "symbol": "BRCA1",
+          "geneid": "672",
+          "strand": "-",
+          "source": "submitted"
+        }
+      ],
+      "molecular_consequence_list": [
+        "missense variant"
+      ],
+      "protein_change": "E1114K, E1241K, E1282K, E1283K, E1297K, E1298K, E1299K, E1320K, E1321K, E1322K, E1338K, E1339K, E1340K, E1342K, E1343K, E1361K, E1362K, E1363K, E1367K, E1368K, E1369K, E1382K, E1383K, E1384K, E139K, E1406K, E1408K, E1409K, E1410K, E179K, E180K, E194K, E196K, E197K, E198K, E218K, E219K, E226K, E227K, E236K, E237K, E239K, E240K, E258K, E259K, E260K, E262K, E265K, E266K, E267K, E268K, E280K, E281K, E304K, E305K, E306K, E307K, E541K, E542K",
+      "fda_recognized_database": ""
+    },
+    "4685876": {
+      "uid": "4685876",
+      "obj_type": "single nucleotide variant",
+      "accession": "VCV004685876",
+      "accession_version": "VCV004685876.1",
+      "title": "NM_007294.4(BRCA1):c.4484+13A>G",
+      "variation_set": [
+        {
+          "measure_id": "4797337",
+          "variation_xrefs": [],
+          "variation_name": "NM_007294.4(BRCA1):c.4484+13A>G",
+          "cdna_change": "NM_007294.4(BRCA1):c.4484+13A>G",
+          "aliases": [],
+          "variation_loc": [
+            {
+              "status": "current",
+              "assembly_name": "GRCh38",
+              "chr": "17",
+              "band": "17q21.31",
+              "start": "43076475",
+              "stop": "43076475",
+              "inner_start": "",
+              "inner_stop": "",
+              "outer_start": "",
+              "outer_stop": "",
+              "display_start": "43076475",
+              "display_stop": "43076475",
+              "assembly_acc_ver": "GCF_000001405.38",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            },
+            {
+              "status": "previous",
+              "assembly_name": "GRCh37",
+              "chr": "17",
+              "band": "17q21.31",
+              "start": "41228492",
+              "stop": "41228492",
+              "inner_start": "",
+              "inner_stop": "",
+              "outer_start": "",
+              "outer_stop": "",
+              "display_start": "41228492",
+              "display_stop": "41228492",
+              "assembly_acc_ver": "GCF_000001405.25",
+              "annotation_release": "",
+              "alt": "",
+              "ref": ""
+            }
+          ],
+          "allele_freq_set": [],
+          "variant_type": "single nucleotide variant",
+          "canonical_spdi": "NC_000017.11:43076474:T:C",
+          "common_name": ""
+        }
+      ],
+      "supporting_submissions": {
+        "scv": [
+          "SCV007330516"
+        ],
+        "rcv": [
+          "RCV006449585"
+        ]
+      },
+      "germline_classification": {
+        "description": "Uncertain significance",
+        "last_evaluated": "2025/06/11 00:00",
+        "review_status": "criteria provided, single submitter",
+        "fda_recognized_database": "",
+        "trait_set": [
+          {
+            "trait_xrefs": [
+              {
+                "db_source": "MedGen",
+                "db_id": "C3661900"
+              }
+            ],
+            "trait_name": "not provided"
+          }
+        ]
+      },
+      "clinical_impact_classification": {
+        "description": "",
+        "last_evaluated": "1/01/01 00:00",
+        "review_status": "",
+        "fda_recognized_database": "",
+        "trait_set": []
+      },
+      "oncogenicity_classification": {
+        "description": "",
+        "last_evaluated": "1/01/01 00:00",
+        "review_status": "",
+        "fda_recognized_database": "",
+        "trait_set": []
+      },
+      "record_status": "",
+      "gene_sort": "BRCA1",
+      "chr_sort": "17",
+      "location_sort": "00000000000043076475",
+      "variation_set_name": "",
+      "variation_set_id": "",
+      "genes": [
+        {
+          "symbol": "BRCA1",
+          "geneid": "672",
+          "strand": "-",
+          "source": "submitted"
+        }
+      ],
+      "molecular_consequence_list": [
+        "intron variant"
+      ],
+      "protein_change": "",
+      "fda_recognized_database": ""
+    }
+  }
+}
